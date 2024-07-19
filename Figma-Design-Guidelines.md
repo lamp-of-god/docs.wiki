@@ -28,7 +28,7 @@ in this document are to be interpreted as described in [RFC 2119](https://datatr
 
 ### General rules
 
-1. Ready to develop frames / pages / components MUST NOT have unnecessary hidden layers and extra elements
+1. `ready-to-develop` frames / pages / components MUST NOT have unnecessary hidden layers and extra elements
 2. There SHOULD BE no more than 12 font styles across the project
 
 ### Example
