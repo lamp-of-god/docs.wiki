@@ -30,3 +30,7 @@ in this document are to be interpreted as described in [RFC 2119](https://datatr
 
 1. Ready to develop frames / pages / components MUST NOT have unnecessary hidden layers and extra elements
 2. There SHOULD BE no more than 12 font styles across the project
+
+### Example
+
+An example of design following abovementioned rules can be found [there](https://www.figma.com/design/obXSBe7f20efb9M1rztnIg/Responsive-Landing-Page-Design-%7C-Website-Home-Page-Design-%7C-Agency-Website-UI-Design-(Community)?node-id=0-1&t=4DbdIKzQHZ5BfpGF-0)
