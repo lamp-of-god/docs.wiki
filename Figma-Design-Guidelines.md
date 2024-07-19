@@ -25,3 +25,8 @@ in this document are to be interpreted as described in [RFC 2119](https://datatr
 3. One SHOULD use Figma versioning for any change in ready-to-develop components right after it was changed
     1. One MUST flag off component from ready-to-develop state in case changes were made until committing to Figma version
 4. One MUST use meaningful descriptions for Figma versions so changes could be tracked
+
+### General rules
+
+1. Ready to develop frames / pages / components MUST NOT have unnecessary hidden layers and extra elements
+2. There SHOULD BE no more than 12 font styles across the project
