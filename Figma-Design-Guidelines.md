@@ -22,8 +22,8 @@ in this document are to be interpreted as described in [RFC 2119](https://datatr
 
 1. Playground MUST be separated from what developer get. Each page to be developed MUST have only one and the latest version of experiments (even if it is in design process)
 2. One MUST flag component / frame / page as `ready-to-develop` when it is finished
-3. One SHOULD use Figma versioning for any change in ready-to-develop components right after it was changed
-    1. One MUST flag off component from ready-to-develop state in case changes were made until committing to Figma version
+3. One SHOULD use Figma versioning for any change in `ready-to-develop` components right after it was changed
+    1. One MUST flag off component from `ready-to-develop` state in case changes were made until committing to Figma version
 4. One MUST use meaningful descriptions for Figma versions so changes could be tracked
 
 ### General rules
