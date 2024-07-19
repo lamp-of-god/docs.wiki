@@ -5,7 +5,7 @@ in this document are to be interpreted as described in [RFC 2119](https://datatr
 
 1. All styles which appear more than once MUST be added as a local style (including, but not limited to: fonts, colors, shadows, strokes, etc)
 2. All values which appear more than once SHOULD be added as a variables (e.g., common margins, paddings, etc.)
-3. All elements in design which appear more than once MUST be a components
+3. All elements in design which appear more than once SHOULD be a components
 
 ### Naming and Formatting Policy:
 
